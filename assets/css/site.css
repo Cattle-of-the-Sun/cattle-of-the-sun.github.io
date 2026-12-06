@@ -231,18 +231,25 @@ a.btn:hover { border-color: var(--accent); box-shadow: 0 0 22px rgba(143, 227, 2
 .lines li:nth-child(2) { color: #c9a2ff; }
 .lines li:nth-child(3) { color: #8ff0e0; }
 
-.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.2rem; }
-.feature {
-	padding: 1.4rem 1.5rem; border-radius: var(--radius); background: var(--bg-2); border: 1px solid var(--line);
-	position: relative; overflow: hidden;
+.video {
+	position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden;
+	background: #000; border: 1px solid var(--line); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
 }
-.feature::before {
-	content: ""; position: absolute; inset: -40% -40% auto auto; width: 180px; height: 180px; border-radius: 50%;
-	background: radial-gradient(closest-side, var(--hue, rgba(111, 216, 255, 0.18)), transparent);
-	pointer-events: none;
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-soon {
+	position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 1rem;
+	background: linear-gradient(rgba(6, 5, 13, 0.55), rgba(6, 5, 13, 0.55)), url("../img/phosphor-sea/card.webp") center / cover;
+	font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; font-size: clamp(0.9rem, 2vw, 1.1rem);
+	text-shadow: 0 0 18px rgba(143, 227, 255, 0.5), 0 2px 6px #000;
 }
-.feature h3 { font-weight: 900; font-size: 1.15rem; margin-bottom: 0.4rem; }
-.feature p { margin: 0; color: var(--muted); }
+.video-soon .play {
+	width: 76px; height: 76px; border-radius: 50%; border: 2px solid rgba(233, 241, 255, 0.75);
+	background: rgba(10, 12, 30, 0.45); box-shadow: 0 0 30px rgba(143, 227, 255, 0.35); position: relative;
+}
+.video-soon .play::after {
+	content: ""; position: absolute; left: 31px; top: 24px;
+	border-style: solid; border-width: 14px 0 14px 22px; border-color: transparent transparent transparent rgba(233, 241, 255, 0.9);
+}
 
 .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .shots a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: #000; aspect-ratio: 16 / 9; }
