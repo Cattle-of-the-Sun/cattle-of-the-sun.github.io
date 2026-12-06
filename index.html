@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,6 +11,8 @@
 	<link rel="apple-touch-icon" href="apple-touch-icon.png">
 	<link rel="preload" href="assets/fonts/cinzel.woff" as="font" type="font/woff" crossorigin>
 	<link rel="stylesheet" href="assets/css/site.css">
+	<script>document.documentElement.classList.replace("no-js", "js");</script>
+	<script src="assets/js/header.js" defer></script>
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="Cattle of the Sun">
 	<meta property="og:title" content="Cattle of the Sun">
@@ -24,9 +26,9 @@
 
 	<header class="site-header">
 		<div class="wrap">
-			<a class="brand" href="./" aria-label="Cattle of the Sun, home">
-				<img class="wide" src="assets/img/studio/logo-horizontal.svg" alt="Cattle of the Sun" width="420" height="87">
-				<img class="narrow" src="assets/img/studio/mark.svg" alt="Cattle of the Sun" width="47" height="35">
+			<a class="brand reveal" href="./" aria-label="Cattle of the Sun, home">
+				<img src="assets/img/studio/mark.svg" alt="" width="47" height="35">
+				<span class="brand-name">Cattle of the Sun</span>
 			</a>
 			<nav class="site-nav" aria-label="Main">
 				<a href="#games">Games</a>
@@ -39,7 +41,7 @@
 	<main id="main">
 		<div class="studio-hero">
 			<div class="wrap">
-				<h1 style="margin:0"><img class="logo" src="assets/img/studio/logo-stacked.svg" alt="Cattle of the Sun" width="560" height="414"></h1>
+				<h1 style="margin:0"><img class="logo" id="hero-logo" src="assets/img/studio/logo-stacked.svg" alt="Cattle of the Sun" width="560" height="414"></h1>
 				<p class="tagline">Strange games, made with maths and sand.</p>
 			</div>
 		</div>
@@ -49,12 +51,12 @@
 				<h2>Games</h2>
 				<div class="games">
 					<a class="game-card" href="phosphor-sea/">
-						<img src="assets/img/phosphor-sea/capsule.webp" alt="Fury ’Neath the Phosphor Sea: glowing jellyfish and fish outlined in neon swirl through luminous fluid" width="1232" height="706" loading="lazy">
+						<img src="assets/img/phosphor-sea/card.webp" alt="Glowing cyan and violet vortices spiralling through dark water, a single neon jellyfish drifting at their edge" width="1400" height="803" loading="lazy">
 						<div class="body">
 							<span class="pill">In development</span>
 							<h3>Fury ’Neath the Phosphor Sea</h3>
-							<p class="muted">A roguelike where there is no hero to steer: you are the fluid. Paint glowing Bloom into a living simulation of the sea and wash back the creatures crawling toward its heart.</p>
-							<p class="muted">PC and mobile.</p>
+							<p class="muted">Embody the raging incompressible Navier-Stokes flow in this fluid bloom roguelike.</p>
+							<p class="muted">PC and Mobile.</p>
 							<span class="more">Discover the game →</span>
 						</div>
 					</a>

@@ -73,9 +73,16 @@ a:hover { text-decoration-thickness: 2px; }
 	border-bottom: 1px solid var(--line);
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; }
-.brand { display: flex; align-items: center; }
-.brand img { height: 34px; width: auto; }
-.narrow { display: none !important; }
+.brand { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+.brand img { height: 36px; width: auto; }
+.brand-name {
+	font-family: var(--head-font); font-weight: 600; text-transform: uppercase; white-space: nowrap;
+	font-size: 1.15rem; letter-spacing: 0.16em; color: var(--text);
+}
+/* Home: the header logo stays hidden while the big logo is on screen (header.js sets .past-hero). */
+.js .brand.reveal { opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity 0.35s, transform 0.35s, visibility 0s 0.35s; }
+.js .past-hero .brand.reveal { opacity: 1; visibility: visible; transform: none; transition: opacity 0.35s, transform 0.35s; }
+@media (prefers-reduced-motion: reduce) { .js .brand.reveal, .js .past-hero .brand.reveal { transition: none; transform: none; } }
 .site-nav { display: flex; gap: 1.6rem; }
 .site-nav a {
 	color: var(--muted); text-decoration: none;
@@ -83,8 +90,8 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--text); }
 @media (max-width: 640px) {
-	.brand img.narrow { height: 32px; }
-	.narrow { display: block !important; }
+	.brand img { height: 30px; }
+	.brand-name { display: none; } /* phones: the mark alone, so the nav fits */
 	.wide { display: none !important; }
 	.site-nav { gap: 1rem; }
 	.site-nav a { font-size: 0.72rem; letter-spacing: 0.08em; }
