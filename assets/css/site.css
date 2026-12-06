@@ -162,7 +162,7 @@ section + section { border-top: 1px solid var(--line); }
 }
 
 /* ------------------------------------------------------------------ about / contact */
-.prose { max-width: 680px; }
+.prose { max-width: 760px; }
 .center .prose { margin-inline: auto; }
 .contact-mail {
 	display: inline-block; margin-top: 0.4rem;
