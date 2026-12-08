@@ -1,5 +1,6 @@
 /* Cattle of the Sun — studio site.
-   Studio pages: night sky, cream Cinzel, sun gold.  Game pages (body.phosphor): the abyss and its glow. */
+   Studio pages: night sky, cream Cinzel, sun gold.  Game pages (body.phosphor): the abyss and its glow.
+   (body.buridan): a sunny pastel meadow. */
 
 @font-face {
 	font-family: "Cinzel";
@@ -282,6 +283,74 @@ a.btn:hover { border-color: var(--accent); box-shadow: 0 0 22px rgba(143, 227, 2
 .back-studio { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--muted); text-decoration: none; font-weight: 700; }
 .back-studio img { height: 26px; width: auto; }
 .back-studio:hover { color: var(--text); }
+
+/* ================================================================== game pages (buridan) */
+/* Buridan's Donkey: a sunny pastel meadow. Cream paper, plum ink, hay gold, mint and meadow greens.
+   The shared game-page rules above are dark by default, so this block recolours each of them. */
+body.buridan {
+	--bg: #fff7ea;
+	--bg-2: #fdeccf;
+	--text: #3a2c4a;
+	--muted: #5a4a66;
+	--accent: #2e7d57; /* links: a deep meadow green (AA on the cream) */
+	--line: rgba(90, 74, 102, 0.18);
+	--hay: #ffd27a;
+	--hay-deep: #f2be62;
+	--mint: #bfead2;
+	--meadow: #a6d9a0;
+	--blush: #ffc8d6;
+	--plum: #5a4a66;
+	--ink: #3a2c4a;
+}
+.buridan h2 { font-family: var(--body-font); font-weight: 900; letter-spacing: 0.08em; }
+.buridan h2::after { height: 4px; background: linear-gradient(90deg, var(--hay-deep), #8fcf98 60%, #f4a3b8); }
+.buridan .site-nav a { font-family: var(--body-font); font-weight: 800; }
+.buridan .skip { color: #fff; }
+.buridan ::selection { background: var(--hay); color: var(--ink); }
+
+.buridan .game-hero .art img { opacity: 1; object-position: 50% 50%; }
+.buridan .game-hero::after { /* the meadow fades into the page */
+	background: linear-gradient(180deg, rgba(255, 247, 234, 0) 0%, rgba(255, 247, 234, 0) 82%, var(--bg) 100%);
+}
+.buridan .game-hero .inner { padding: clamp(4rem, 10vw, 7.5rem) 0 clamp(3.5rem, 8vw, 6rem); }
+.buridan .game-hero h1 { width: min(600px, 86vw); }
+.buridan .game-hero h1 img { filter: drop-shadow(0 6px 16px rgba(90, 74, 102, 0.22)); }
+.buridan .game-hero .tag {
+	color: var(--ink); font-weight: 900; letter-spacing: 0.16em;
+	text-shadow: 0 0 10px #fff7ea, 0 0 22px rgba(255, 247, 234, 0.9);
+}
+.buridan .btn {
+	border: 2px solid var(--plum); color: var(--ink); background: rgba(255, 247, 234, 0.92);
+	box-shadow: 0 3px 0 var(--plum); backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+.buridan .btn.primary { background: var(--hay); border-color: var(--plum); }
+.buridan a.btn { transition: transform 0.15s, box-shadow 0.15s, background 0.15s; }
+.buridan a.btn:hover { border-color: var(--plum); background: var(--mint); transform: translateY(-1px); box-shadow: 0 4px 0 var(--plum); }
+
+.buridan .facts { background: var(--bg-2); border: 2px solid var(--line); }
+.buridan .facts dt { color: var(--plum); }
+
+/* The three lines, each under a stroke of pastel highlighter. */
+.buridan .lines li { color: var(--ink); width: fit-content; padding: 0 0.25em; margin: 0.35rem 0; }
+.buridan .lines li:nth-child(1) { color: var(--ink); background: linear-gradient(transparent 55%, var(--hay) 55%, var(--hay) 92%, transparent 92%); }
+.buridan .lines li:nth-child(2) { color: var(--ink); background: linear-gradient(transparent 55%, var(--mint) 55%, var(--mint) 92%, transparent 92%); }
+.buridan .lines li:nth-child(3) { color: var(--ink); background: linear-gradient(transparent 55%, var(--blush) 55%, var(--blush) 92%, transparent 92%); }
+
+.buridan .video { background: var(--bg-2); border: 2px solid var(--line); box-shadow: 0 18px 46px rgba(90, 74, 102, 0.2); }
+.buridan .video-soon {
+	color: #fff7ea;
+	background: linear-gradient(rgba(58, 44, 74, 0.44), rgba(58, 44, 74, 0.44)), url("../img/buridans-donkey/card.webp") center / cover;
+	text-shadow: 0 2px 0 rgba(58, 44, 74, 0.6), 0 0 16px rgba(58, 44, 74, 0.7);
+}
+.buridan .video-soon .play { border: 3px solid #fff7ea; background: rgba(255, 210, 122, 0.85); box-shadow: 0 4px 0 rgba(58, 44, 74, 0.55); }
+.buridan .video-soon .play::after { border-color: transparent transparent transparent var(--ink); }
+
+.buridan .shots a { background: var(--bg-2); border: 2px solid var(--line); box-shadow: 0 8px 24px rgba(90, 74, 102, 0.14); }
+.buridan .lightbox::backdrop { background: rgba(42, 32, 54, 0.9); }
+.buridan .lightbox button { background: #fff7ea; color: var(--ink); border: 2px solid var(--plum); }
+
+.buridan .contact-mail { font-family: var(--body-font); font-weight: 900; letter-spacing: 0.02em; color: var(--ink); border-bottom: 4px solid var(--hay); }
+.buridan .contact-mail:hover { border-bottom-color: var(--accent); }
 
 /* ================================================================== 404 (black on white) */
 body.paper { --bg: #ffffff; --text: #111111; --muted: #555555; --accent: #111111; background: #fff; color: #111; }
