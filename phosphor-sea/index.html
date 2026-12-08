@@ -79,17 +79,13 @@
 			<div class="wrap">
 				<h2>Trailer</h2>
 				<div class="video">
-					<!-- When the trailer is up: delete the placeholder div below and uncomment the iframe,
-					     replacing VIDEO_ID with the YouTube video id (the part after watch?v=). -->
-					<!--
-					<iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID?rel=0" title="Fury ’Neath the Phosphor Sea, trailer"
-						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-						referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-					-->
-					<div class="video-soon" role="img" aria-label="Trailer coming soon">
+					<!-- Click to play: YouTube only loads when pressed (assets/js/video.js). -->
+					<a class="video-poster" href="https://www.youtube.com/watch?v=WjDzqY224RU" data-video="WjDzqY224RU"
+						aria-label="Fury ’Neath the Phosphor Sea, trailer">
+						<img src="../assets/img/phosphor-sea/trailer-poster.webp" alt="" width="1280" height="720" loading="lazy">
 						<span class="play" aria-hidden="true"></span>
-						<span>Trailer coming soon</span>
-					</div>
+						<span class="video-note">Plays from YouTube</span>
+					</a>
 				</div>
 			</div>
 		</section>
@@ -129,5 +125,6 @@
 		<img alt="">
 	</dialog>
 	<script src="../assets/js/gallery.js" defer></script>
+	<script src="../assets/js/video.js" defer></script>
 </body>
 </html>
