@@ -336,6 +336,7 @@ body.buridan {
 .buridan .video-soon .play::after { border-color: transparent transparent transparent var(--ink); }
 
 .buridan .shots a { background: var(--bg-2); border: 2px solid var(--line); box-shadow: 0 8px 24px rgba(90, 74, 102, 0.14); }
+.buridan .shots a:nth-child(2) { grid-column: 1 / -1; } /* the calm key shot, then the boss, both wide; the rest in pairs */
 .buridan .lightbox::backdrop { background: rgba(42, 32, 54, 0.9); }
 .buridan .lightbox button { background: #fff7ea; color: var(--ink); border: 2px solid var(--plum); }
 
